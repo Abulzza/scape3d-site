@@ -232,9 +232,9 @@
 
 <sc-if value="{{playing}}" hint-placeholder-val="{{ false }}">
 <div role="dialog" aria-modal="true" aria-label="Film player" onClick="{{closePlay}}" style="position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(18,18,18,.82); backdrop-filter: blur(10px)">
-<div onClick="{{noop}}" style="position: relative; width: min(1100px, 100%); aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #121212; box-shadow: 0 30px 80px rgba(0,0,0,.5)">
+<div onClick="{{noop}}" style="position: relative; width: min(1100px, 100%); aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 30px 80px rgba(0,0,0,.5)">
 <iframe src="{{playSrc}}" title="Film" allow="autoplay; fullscreen" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe>
-<div aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 64px; height: 64px; background: #121212"></div>
+<div aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 56px; height: 56px; background: #000"></div>
 </div>
 <button type="button" onClick="{{closePlay}}" aria-label="Close film" style="position: absolute; top: 18px; right: 18px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #EEEBF3; color: #121212; font-size: 22px; cursor: pointer">\u2715</button>
 </div>
